@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* Custom Theme Variables based on your PM Persona */
+@theme {
+  --color-brand-navy: #0F172A;
+  --color-brand-emerald: #10B981; /* Represents growth/Botany background */
+  --color-brand-slate: #64748B;
+}
