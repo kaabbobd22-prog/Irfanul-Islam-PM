@@ -1,7 +1,7 @@
 import React from 'react';
-import Hero from '../components/Hero';
 import PerformanceChart from '../components/PerformanceChart';
-
+import CertificateGallery from '../components/CertificateGallery';
+import Hero from "../components/Hero";
 const Home = () => {
   return (
     <div className="pt-20 bg-white">
@@ -49,7 +49,8 @@ const Home = () => {
                 <h3 className="text-xl font-black text-slate-900 leading-tight">Project Management Trainee Intern</h3>
                 <p className="text-emerald-600 font-bold text-sm mb-4 tracking-wide">Excelerate (Remote) | Dec 2025 – Jan 2026</p>
                 <ul className="list-disc list-outside ml-4 text-slate-600 space-y-2 text-sm">
-                  <li>Achieved an outstanding **95% overall evaluation** in a 360-degree feedback assessment.</li>
+                  {/* Star marks removed and bold class added here */}
+                  <li>Achieved an outstanding <span className="font-bold text-slate-900">95% overall evaluation</span> in a 360-degree feedback assessment.</li>
                   <li>Took full ownership of tasks, acting as a reliable and influential leader for teammates.</li>
                   <li>Mentored colleagues on time-management techniques and innovative problem-solving.</li>
                 </ul>
@@ -72,7 +73,6 @@ const Home = () => {
           {/* Right Column: Verified Performance Dashboard */}
           <div className="lg:col-span-1">
             <div className="sticky top-28 space-y-8">
-               {/* This is the chart component we created earlier */}
                <PerformanceChart />
                
                <div className="p-6 bg-slate-900 rounded-3xl text-white shadow-xl">
@@ -116,23 +116,21 @@ const Home = () => {
           </div>
         </div>
 
-        {/* 5. Top Credentials Preview (Trust Signals) */}
-        <div className="mb-20 py-12 border-y border-slate-100">
+        {/* 5. Certificate Gallery (Replaced Static Preview) */}
+        <div className="mb-20 pt-12 border-t border-slate-100">
            <div className="flex justify-between items-center mb-10">
               <h2 className="text-2xl font-black text-slate-900 uppercase tracking-tight">Verified Credentials</h2>
-              <span className="text-xs font-bold text-slate-400 uppercase tracking-widest">3+ Major Awards</span>
+              <span className="text-xs font-bold text-slate-400 uppercase tracking-widest">Professional Certifications</span>
            </div>
-           <div className="grid md:grid-cols-4 gap-4">
-              {["British Council B2", "Startup Chattogram", "36th Sci-Tech Week 3rd", "Excelerate PM Cert"].map(cert => (
-                <div key={cert} className="p-4 bg-white border border-slate-100 rounded-xl text-center shadow-sm">
-                   <p className="text-[10px] font-black uppercase text-slate-900">{cert}</p>
-                </div>
-              ))}
+           
+           {/* Rendering the updated Gallery here */}
+           <div className="-mx-6 md:mx-0">
+             <CertificateGallery />
            </div>
         </div>
 
         {/* 6. Professional References */}
-        <div className="py-12">
+        <div className="py-12 border-t border-slate-100">
           <h2 className="text-2xl font-black text-slate-900 mb-10 uppercase tracking-tight text-center">Verified References</h2>
           <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
             <div className="p-10 bg-white border border-slate-100 rounded-[2.5rem] shadow-sm hover:shadow-xl transition-all">

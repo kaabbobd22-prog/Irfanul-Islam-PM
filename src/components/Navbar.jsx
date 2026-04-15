@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import DownloadCV from '../components/DownloadButton';
+import DownloadCV from './DownloadCV';
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
